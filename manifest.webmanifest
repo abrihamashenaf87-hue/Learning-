@@ -1,0 +1,30 @@
+{
+ "name": "Learn 𝑨𝖘𝒉𝖊𝖓𝖆𝔉𝖎.𝑨𝖇𝖗𝖊𝒉𝖆𝖒",
+ "short_name": "Learn Ashenafi",
+ "description": "Grades 9–12 notes, books and practice",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#faf9ff",
+ "theme_color": "#17143b",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
